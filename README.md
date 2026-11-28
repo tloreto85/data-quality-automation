@@ -1,5 +1,7 @@
 # Data Quality Automation
 
+[![CI](https://github.com/tloreto85/data-quality-automation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tloreto85/data-quality-automation/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue) ![DuckDB](https://img.shields.io/badge/Database-DuckDB-yellow) ![License MIT](https://img.shields.io/badge/License-MIT-green)
+
 Python and SQL quality gates for synthetic financial transactions. DuckDB is the primary engine; SQLite is an explicitly selected portable SQL reference backend. No cloud credentials or real financial data are needed.
 
 ## Quick start
@@ -41,11 +43,11 @@ Windows CMD: `docker run --rm -v "%cd%\reports:/app/reports" data-quality`.
 
 ## CI
 
-Windows and Ubuntu runners install DuckDB and execute the full suite. Reports are uploaded separately. The workflow is configured, not yet verified on GitHub.
+Windows and Ubuntu runners install DuckDB and execute the full suite. Reports are uploaded separately. Both Windows and Ubuntu jobs passed in [the verified CI run](https://github.com/tloreto85/data-quality-automation/actions/runs/46094547276).
 
 ## Validation status
 
-See [local validation](docs/validation.md). DuckDB execution, Docker and remote CI remain pending until run in an environment with dependencies installed.
+See [local validation](docs/validation.md). The maintainer reported 24/24 passing tests in Docker (3.56 s), including both database engines. Windows and Linux CI jobs were verified. See the validation evidence for scope and limitations.
 
 ## Roadmap
 
