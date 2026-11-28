@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM source s JOIN target t ON s.id=t.id WHERE s.account_id IS DISTINCT FROM t.account_id OR s.amount_cents IS DISTINCT FROM t.amount_cents OR s.currency IS DISTINCT FROM t.currency OR s.status IS DISTINCT FROM t.status OR s.event_date IS DISTINCT FROM t.event_date;

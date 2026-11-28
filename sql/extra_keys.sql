@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM target t WHERE NOT EXISTS (SELECT 1 FROM source s WHERE s.id=t.id);

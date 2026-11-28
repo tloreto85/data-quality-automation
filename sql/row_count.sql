@@ -1,0 +1,1 @@
+SELECT ABS((SELECT COUNT(*) FROM source)-(SELECT COUNT(*) FROM target));

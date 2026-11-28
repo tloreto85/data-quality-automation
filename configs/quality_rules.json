@@ -1,0 +1,12 @@
+{
+  "completeness": 0,
+  "uniqueness": 0,
+  "validity": 0,
+  "integrity": 0,
+  "freshness": 0,
+  "row_count": 0,
+  "missing_keys": 0,
+  "extra_keys": 0,
+  "field_mismatch": 0,
+  "aggregate": 0
+}
